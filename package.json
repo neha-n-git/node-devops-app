@@ -1,0 +1,14 @@
+{
+  "name": "node-devops-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app with MongoDB",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "build": "node --check app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0"
+  }
+}
