@@ -28,6 +28,7 @@ app.get('/health', (req, res) => {
   });
 });
 
+app.get('/about', (req, res) => res.send('Node.js DevOps demo application'));
 mongoose
   .connect(MONGO_URL)
   .then(() => console.log('MongoDB connected'))
